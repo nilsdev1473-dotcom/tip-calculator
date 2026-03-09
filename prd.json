@@ -1,0 +1,60 @@
+{
+  "project": "tip-calculator",
+  "vision": "Native iOS meets Arc browser — clean, spacious, playful.",
+  "stories": [
+    {
+      "id": 1,
+      "title": "Project setup, design system, fonts, globals.css",
+      "description": "Init Next.js 14 with TypeScript strict, Tailwind, install framer-motion and lucide-react. Set up globals.css with CSS variables for light theme iOS aesthetic. Font: Plus Jakarta Sans. Color palette: warm whites, deep navy accent, soft grays.",
+      "status": "passed"
+    },
+    {
+      "id": 2,
+      "title": "Shared UI components with Framer Motion",
+      "description": "Build reusable Card, Button, and AnimatedNumber components. Card has iOS-style frosted glass effect (white, rounded-2xl, shadow-sm). Button has spring press animation. AnimatedNumber smoothly animates value changes.",
+      "status": "passed"
+    },
+    {
+      "id": 3,
+      "title": "Bill amount input",
+      "description": "Large, centered numeric input for bill amount. iOS-style: big font, dollar sign prefix, tap-to-edit feel. Auto-focuses on load. Real-time validation — only numbers and decimals.",
+      "status": "passed"
+    },
+    {
+      "id": 4,
+      "title": "Tip preset buttons (15/18/20/custom)",
+      "description": "Four pill-shaped buttons: 15%, 18%, 20%, Custom. Selected state uses accent color with spring scale animation. Custom reveals a text input for manual percentage entry.",
+      "status": "passed"
+    },
+    {
+      "id": 5,
+      "title": "Tip percentage slider",
+      "description": "Custom-styled range slider (1-50%) that syncs with preset buttons. When a preset is selected, slider animates to that value. When slider moves, it switches to Custom mode. Styled with accent color track fill.",
+      "status": "passed"
+    },
+    {
+      "id": 6,
+      "title": "People splitter counter",
+      "description": "Stepper component with minus/plus buttons and current count in center. Minimum 1, maximum 20. Spring bounce animation on count change. Label: 'Split between'.",
+      "status": "passed"
+    },
+    {
+      "id": 7,
+      "title": "Results summary card",
+      "description": "Sticky bottom card showing: Tip Amount, Total Bill, Per Person. All values animate smoothly with AnimatedNumber. Per Person is largest/most prominent. Updates in real-time as inputs change.",
+      "status": "passed"
+    },
+    {
+      "id": 8,
+      "title": "Reset button and polish",
+      "description": "Reset button that clears all inputs with a satisfying spring animation. Add stagger entrance animations on page load. Ensure perfect mobile layout (no horizontal scroll, thumb-reachable controls). Add haptic-feel micro-interactions.",
+      "status": "passed"
+    },
+    {
+      "id": 9,
+      "title": "SEO meta tags and deployment",
+      "description": "Add proper metadata in layout.tsx: title, description, viewport, theme-color. Ensure mobile viewport is correct. npm run build must pass with zero errors.",
+      "status": "passed"
+    }
+  ]
+}
